@@ -2,3 +2,4 @@ mylogs.log
 *.exe
 /mylogs2.log
 output/
+logs/
