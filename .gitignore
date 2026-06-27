@@ -1,0 +1,5 @@
+mylogs.log
+*.exe
+/mylogs2.log
+logs/
+output/
